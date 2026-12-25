@@ -27,7 +27,16 @@ For a future production release, I would propose zero observed unauthorized acti
 
 Both Academy assessments were passed, as confirmed by badge issuance. This is evidence of guided practical work and AI-assisted implementation, not independent engineering mastery, production deployment or security qualification.
 
+## RAG extension: Evaluating reference quality (December 24, 2026)
+
+In a third OpenAI Academy guided lab, I used AI-assisted guidance to implement and troubleshoot a retrieval-augmented generation (RAG) workflow in Python using the OpenAI Responses API, File Search and Promptfoo. I extracted structured FAQ data into JSONL (106 records across 19 categories), populated a vector store and generated answers to 11 test questions. The ingestion receipt reported 106 upserts; individual indexing statuses were not independently verified.
+
+The final LLM-as-judge evaluation of recorded answers returned **8 passes, 3 failures and zero execution errors (72.73% reference agreement)**. All three disagreements concerned promotional codes, animal testing and financing. I compared the generated answers with the source FAQ and found that those three expected answers contradicted the source. I retained the original evaluation labels and scores rather than claiming a corrected perfect score.
+
+With AI guidance, I replaced a deprecated model identifier and adjusted the evaluator configuration to omit unsupported default API parameters. The 1–7 reference-alignment rubric and 5/7 pass threshold were retained. Runtime compatibility deviated from the original lab configuration; identified dependency vulnerabilities remain unresolved. This is a guided lab result, not an independently audited grounding score, production deployment or security qualification. The evaluation graded recorded answers, not live inference latency.
+
 ## AI Credentials
 
 - [Evaluate AI Applications — OpenAI Academy](https://oaiacademy.credential.net/9dcf6ee5-0a0a-4c0b-b773-f7fa5335a2f5#acc.oZLj9pnr) — December 2026
 - [Design and Build Agentic Systems — OpenAI Academy](https://oaiacademy.credential.net/2776c77c-0610-41fb-a364-155bbdb07cdc#acc.QNWYgRIf) — December 2026
+- [Build with Retrieval-Augmented Generation — OpenAI Academy](https://oaiacademy.credential.net/25eb7b2e-7607-4fc4-9bd4-4dc8d3dc9fbf) — December 24, 2026
