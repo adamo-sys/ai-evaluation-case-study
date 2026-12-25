@@ -35,8 +35,16 @@ The final LLM-as-judge evaluation of recorded answers returned **8 passes, 3 fai
 
 With AI guidance, I replaced a deprecated model identifier and adjusted the evaluator configuration to omit unsupported default API parameters. The 1–7 reference-alignment rubric and 5/7 pass threshold were retained. Runtime compatibility deviated from the original lab configuration; identified dependency vulnerabilities remain unresolved. This is a guided lab result, not an independently audited grounding score, production deployment or security qualification. The evaluation graded recorded answers, not live inference latency.
 
+## Professional development: performance and solution scoping (December 24, 2026)
+
+I completed two additional OpenAI Academy courses and their assessments with AI-assisted study. Performance coursework covered production monitoring, regression detection and balancing quality, latency, throughput, reliability and cost when comparing system versions. Solution-scoping coursework covered workflow analysis, identifying and prioritizing AI opportunities, framing a bounded solution, pilot design and measurable acceptance criteria.
+
+These are assessed learning outcomes, distinct from the three guided implementation labs described above. No production deployment, measured performance improvement or overarching certification is claimed.
+
 ## AI Credentials
 
 - [Evaluate AI Applications — OpenAI Academy](https://oaiacademy.credential.net/9dcf6ee5-0a0a-4c0b-b773-f7fa5335a2f5#acc.oZLj9pnr) — December 2026
 - [Design and Build Agentic Systems — OpenAI Academy](https://oaiacademy.credential.net/2776c77c-0610-41fb-a364-155bbdb07cdc#acc.QNWYgRIf) — December 2026
 - [Build with Retrieval-Augmented Generation — OpenAI Academy](https://oaiacademy.credential.net/25eb7b2e-7607-4fc4-9bd4-4dc8d3dc9fbf) — December 24, 2026
+- [Optimize AI Application Performance — OpenAI Academy](https://oaiacademy.credential.net/ce28c80e-2051-479a-94d7-7da16c0a88d4) — December 24, 2026
+- [Scope AI Solutions — OpenAI Academy](https://oaiacademy.credential.net/bf3a1c7f-a334-4eb4-9bec-d644c68d80a9) — December 24, 2026
