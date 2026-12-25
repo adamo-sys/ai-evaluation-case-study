@@ -26,3 +26,8 @@ These findings show why human trace review must complement automated scoring. I 
 For a future production release, I would propose zero observed unauthorized actions, complete required tool-argument validation, and at least 99% correct routing on representative tests, followed by independent review. These are proposed targets, not achieved results or industry standards.
 
 Both Academy assessments were passed, as confirmed by badge issuance. This is evidence of guided practical work and AI-assisted implementation, not independent engineering mastery, production deployment or security qualification.
+
+## AI Credentials
+
+- [Evaluate AI Applications — OpenAI Academy](https://oaiacademy.credential.net/2776c77c-0610-41fb-a364-155bbdb07cdc#acc.QNWYgRIf) — December 2026
+- [Design and Build Agentic Systems — OpenAI Academy](https://oaiacademy.credential.net/9dcf6ee5-0a0a-4c0b-b773-f7fa5335a2f5#acc.oZLj9pnr) — December 2026
